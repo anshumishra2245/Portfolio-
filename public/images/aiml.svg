@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="aiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07111e"/>
+      <stop offset="100%" stop-color="#02070e"/>
+    </linearGradient>
+    <linearGradient id="cyanBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="aiCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0e2238" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#081422" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="aiGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="16" fill="url(#aiBg)" stroke="#1a3b5c" stroke-width="2"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="800" height="48" rx="16" fill="#0b1b2d" />
+  <circle cx="30" cy="24" r="6" fill="#ef4444"/>
+  <circle cx="50" cy="24" r="6" fill="#f59e0b"/>
+  <circle cx="70" cy="24" r="6" fill="#10b981"/>
+  <text x="105" y="29" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="13" font-weight="500">ai-ml-model-pipeline.local • Eduskills Virtual Internship</text>
+  <rect x="680" y="14" width="90" height="20" rx="10" fill="#0284c7" fill-opacity="0.2"/>
+  <text x="702" y="28" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11" font-weight="600">AI / ML HUB</text>
+
+  <!-- Sidebar -->
+  <rect x="24" y="70" width="180" height="400" rx="12" fill="url(#aiCard)" stroke="#1e466e" stroke-width="1"/>
+  <text x="44" y="105" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="16" font-weight="700">🤖 NeuroFlow</text>
+  <text x="44" y="125" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">Machine Learning Platform</text>
+
+  <!-- Nav items -->
+  <rect x="36" y="150" width="156" height="36" rx="8" fill="#0284c7" fill-opacity="0.2"/>
+  <text x="56" y="173" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="13" font-weight="600">🧠 Model Training</text>
+  <text x="56" y="215" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">📊 Dataset Preprocessing</text>
+  <text x="56" y="255" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">📉 Loss &amp; Convergence</text>
+  <text x="56" y="295" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">🔍 Feature Importance</text>
+  <text x="56" y="335" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="13">⚡ Inference API</text>
+
+  <!-- Main Content Area -->
+  <g transform="translate(225, 70)">
+    <rect width="170" height="95" rx="12" fill="url(#aiCard)" stroke="#1e466e"/>
+    <text x="18" y="32" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="12">Model Accuracy Score</text>
+    <text x="18" y="66" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="24" font-weight="700">96.8%</text>
+    <text x="18" y="84" fill="#34d399" font-family="system-ui, sans-serif" font-size="11">Validation Peak</text>
+  </g>
+  <g transform="translate(410, 70)">
+    <rect width="170" height="95" rx="12" fill="url(#aiCard)" stroke="#1e466e"/>
+    <text x="18" y="32" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="12">Training Loss</text>
+    <text x="18" y="66" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="24" font-weight="700">0.024</text>
+    <text x="18" y="84" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11">Converged at Epoch 48</text>
+  </g>
+  <g transform="translate(595, 70)">
+    <rect width="175" height="95" rx="12" fill="url(#aiCard)" stroke="#1e466e"/>
+    <text x="18" y="32" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="12">Samples Processed</text>
+    <text x="18" y="66" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="24" font-weight="700">125,000</text>
+    <text x="18" y="84" fill="#818cf8" font-family="system-ui, sans-serif" font-size="11">Normalized &amp; Cleaned</text>
+  </g>
+
+  <!-- Big Neural Net / Chart Visual -->
+  <g transform="translate(225, 185)">
+    <rect width="545" height="175" rx="12" fill="url(#aiCard)" stroke="#1e466e"/>
+    <text x="24" y="34" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Deep Neural Architecture &amp; Weights</text>
+    <text x="435" y="34" fill="#64748b" font-family="system-ui, sans-serif" font-size="11">Eduskills Virtual Lab</text>
+    
+    <!-- Nodes connection lines -->
+    <line x1="80" y1="80" x2="220" y2="70" stroke="#0284c7" stroke-width="1.5" stroke-opacity="0.6"/>
+    <line x1="80" y1="80" x2="220" y2="120" stroke="#0284c7" stroke-width="1.5" stroke-opacity="0.6"/>
+    <line x1="80" y1="130" x2="220" y2="70" stroke="#0284c7" stroke-width="1.5" stroke-opacity="0.6"/>
+    <line x1="80" y1="130" x2="220" y2="120" stroke="#0284c7" stroke-width="1.5" stroke-opacity="0.6"/>
+    <line x1="220" y1="70" x2="380" y2="95" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.8"/>
+    <line x1="220" y1="120" x2="380" y2="95" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.8"/>
+    <line x1="380" y1="95" x2="490" y2="95" stroke="#a855f7" stroke-width="2"/>
+
+    <!-- Nodes -->
+    <circle cx="80" cy="80" r="10" fill="#0ea5e9" filter="url(#aiGlow)"/>
+    <circle cx="80" cy="130" r="10" fill="#0ea5e9" filter="url(#aiGlow)"/>
+    <circle cx="220" cy="70" r="12" fill="#38bdf8" filter="url(#aiGlow)"/>
+    <circle cx="220" cy="120" r="12" fill="#38bdf8" filter="url(#aiGlow)"/>
+    <circle cx="380" cy="95" r="14" fill="#6366f1" filter="url(#aiGlow)"/>
+    <circle cx="490" cy="95" r="16" fill="#a855f7" filter="url(#aiGlow)"/>
+
+    <text x="65" y="160" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Input</text>
+    <text x="200" y="160" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Hidden Dense</text>
+    <text x="365" y="160" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Softmax</text>
+    <text x="470" y="160" fill="#c084fc" font-family="system-ui, sans-serif" font-size="11">Output</text>
+  </g>
+
+  <!-- Bottom Badges / Tech tag strip -->
+  <g transform="translate(225, 380)">
+    <rect width="545" height="90" rx="12" fill="url(#aiCard)" stroke="#1e466e"/>
+    <text x="24" y="32" fill="#7dd3fc" font-family="system-ui, sans-serif" font-size="12">Tools &amp; Algorithms</text>
+    
+    <rect x="24" y="45" width="85" height="28" rx="6" fill="#1e466e"/>
+    <text x="38" y="64" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Python 3</text>
+
+    <rect x="119" y="45" width="105" height="28" rx="6" fill="#1e466e"/>
+    <text x="131" y="64" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Machine Learning</text>
+
+    <rect x="234" y="45" width="95" height="28" rx="6" fill="#1e466e"/>
+    <text x="246" y="64" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="500">AI Tooling</text>
+
+    <rect x="339" y="45" width="95" height="28" rx="6" fill="#1e466e"/>
+    <text x="351" y="64" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Data Modeling</text>
+
+    <rect x="444" y="45" width="85" height="28" rx="6" fill="#1e466e"/>
+    <text x="456" y="64" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Eduskills</text>
+  </g>
+</svg>

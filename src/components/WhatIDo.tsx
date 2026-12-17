@@ -88,23 +88,24 @@ const WhatIDo = () => {
 
             <div className="what-content-in">
               <h3>DEVELOP</h3>
-              <h4>Description</h4>
+              <h4>Full Stack &amp; Web</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                Engineering full-stack web applications and robust architectures
+                using Python, Django, Java, and JavaScript with responsive UI and
+                secure backend databases.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
+                <div className="what-tags">Python</div>
+                <div className="what-tags">Django</div>
+                <div className="what-tags">Java</div>
                 <div className="what-tags">JavaScript</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">Three.js</div>
-                <div className="what-tags">React</div>
-                <div className="what-tags">Css</div>
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">PHP</div>
-                <div className="what-tags">MySql</div>
+                <div className="what-tags">HTML5</div>
+                <div className="what-tags">CSS3</div>
+                <div className="what-tags">Django ORM</div>
+                <div className="what-tags">SQLite</div>
+                <div className="what-tags">Full Stack</div>
+                <div className="what-tags">RESTful APIs</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -128,22 +129,23 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>DESIGN</h3>
-              <h4>Description</h4>
+              <h3>AI &amp; SECURITY</h3>
+              <h4>Specialized Disciplines</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                Applying machine learning models and industry cybersecurity
+                practices, CSRF prevention, form validation, and secure data
+                management.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Blender</div>
-                <div className="what-tags">Zbrush</div>
-                <div className="what-tags">UI Design</div>
-                <div className="what-tags">Motion</div>
-                <div className="what-tags">Rigging</div>
-                <div className="what-tags">3D Animation</div>
-                <div className="what-tags">Character Design</div>
-                <div className="what-tags">Modelling</div>
+                <div className="what-tags">AI-ML</div>
+                <div className="what-tags">Cybersecurity</div>
+                <div className="what-tags">Cisco Netacad</div>
+                <div className="what-tags">Eduskills Virtual Lab</div>
+                <div className="what-tags">CSRF Defense</div>
+                <div className="what-tags">Secure Data</div>
+                <div className="what-tags">Django Admin</div>
+                <div className="what-tags">Data Structures</div>
               </div>
               <div className="what-arrow"></div>
             </div>

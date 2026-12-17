@@ -6,9 +6,11 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          Aspiring IT professional and Computer Science engineer with a strong
+          foundation in programming, data structures, and problem-solving.
+          Specialized in Full Stack Web Development with Python, Django, Java, and
+          JavaScript, complemented by hands-on training in AI-ML and Cybersecurity
+          to engineer secure, scalable solutions.
         </p>
       </div>
     </div>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="workoutBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#140b1c"/>
+      <stop offset="100%" stop-color="#07040a"/>
+    </linearGradient>
+    <linearGradient id="fireGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="purpleCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#241433" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#150a1f" stop-opacity="0.95"/>
+    </linearGradient>
+    <filter id="workoutGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="500" rx="16" fill="url(#workoutBg)" stroke="#3b1f52" stroke-width="2"/>
+
+  <!-- Top bar -->
+  <rect x="0" y="0" width="800" height="48" rx="16" fill="#1b0e27" />
+  <circle cx="30" cy="24" r="6" fill="#ef4444"/>
+  <circle cx="50" cy="24" r="6" fill="#f59e0b"/>
+  <circle cx="70" cy="24" r="6" fill="#10b981"/>
+  <text x="105" y="29" fill="#c084fc" font-family="system-ui, sans-serif" font-size="13" font-weight="500">fitpulse-diet-planner.local • Responsive Web App</text>
+  <rect x="680" y="14" width="90" height="20" rx="10" fill="#f97316" fill-opacity="0.2"/>
+  <text x="704" y="28" fill="#fb923c" font-family="system-ui, sans-serif" font-size="11" font-weight="600">FULL STACK</text>
+
+  <!-- Sidebar -->
+  <rect x="24" y="70" width="180" height="400" rx="12" fill="url(#purpleCard)" stroke="#451e6b" stroke-width="1"/>
+  <text x="44" y="105" fill="#f43f5e" font-family="system-ui, sans-serif" font-size="16" font-weight="700">⚡ FitPulse</text>
+  <text x="44" y="125" fill="#a855f7" font-family="system-ui, sans-serif" font-size="11">Personal Workout &amp; Diet</text>
+
+  <!-- Nav items -->
+  <rect x="36" y="150" width="156" height="36" rx="8" fill="#ec4899" fill-opacity="0.2"/>
+  <text x="56" y="173" fill="#f472b6" font-family="system-ui, sans-serif" font-size="13" font-weight="600">🏋️ Workout Plans</text>
+  <text x="56" y="215" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="13">🥗 Diet &amp; Nutrition</text>
+  <text x="56" y="255" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="13">🔥 Calorie Tracker</text>
+  <text x="56" y="295" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="13">📱 Mobile View</text>
+  <text x="56" y="335" fill="#d8b4fe" font-family="system-ui, sans-serif" font-size="13">📈 User Progress</text>
+
+  <!-- Main Content Area -->
+  <g transform="translate(225, 70)">
+    <rect width="170" height="95" rx="12" fill="url(#purpleCard)" stroke="#451e6b"/>
+    <text x="18" y="32" fill="#c084fc" font-family="system-ui, sans-serif" font-size="12">Daily Active Calories</text>
+    <text x="18" y="66" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="24" font-weight="700">2,150 kcal</text>
+    <text x="18" y="84" fill="#fb923c" font-family="system-ui, sans-serif" font-size="11">Target: 2,400 kcal</text>
+  </g>
+  <g transform="translate(410, 70)">
+    <rect width="170" height="95" rx="12" fill="url(#purpleCard)" stroke="#451e6b"/>
+    <text x="18" y="32" fill="#c084fc" font-family="system-ui, sans-serif" font-size="12">Hydration &amp; Macros</text>
+    <text x="18" y="66" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="24" font-weight="700">3.2 Liters</text>
+    <text x="18" y="84" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="11">Protein: 140g reached</text>
+  </g>
+  <g transform="translate(595, 70)">
+    <rect width="175" height="95" rx="12" fill="url(#purpleCard)" stroke="#451e6b"/>
+    <text x="18" y="32" fill="#c084fc" font-family="system-ui, sans-serif" font-size="12">Weekly Consistency</text>
+    <text x="18" y="66" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="24" font-weight="700">6 / 7 Days</text>
+    <text x="18" y="84" fill="#4ade80" font-family="system-ui, sans-serif" font-size="11">High Momentum</text>
+  </g>
+
+  <!-- Big Interactive Routine Card -->
+  <g transform="translate(225, 185)">
+    <rect width="545" height="175" rx="12" fill="url(#purpleCard)" stroke="#451e6b"/>
+    <text x="24" y="34" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Personalized Workout Routine</text>
+    <text x="410" y="34" fill="#a855f7" font-family="system-ui, sans-serif" font-size="11">Responsive Layout</text>
+    
+    <!-- Exercise bars -->
+    <rect x="24" y="60" width="495" height="26" rx="6" fill="#3b1d54"/>
+    <rect x="24" y="60" width="370" height="26" rx="6" fill="url(#fireGrad)"/>
+    <text x="36" y="78" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Upper Body Hypertrophy • 4 Sets</text>
+    <text x="445" y="78" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">85% Complete</text>
+
+    <rect x="24" y="98" width="495" height="26" rx="6" fill="#3b1d54"/>
+    <rect x="24" y="98" width="280" height="26" rx="6" fill="url(#fireGrad)"/>
+    <text x="36" y="116" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Core &amp; Mobility Circuit • 3 Rounds</text>
+    <text x="445" y="116" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">60% Complete</text>
+
+    <rect x="24" y="136" width="495" height="26" rx="6" fill="#3b1d54"/>
+    <rect x="24" y="136" width="450" height="26" rx="6" fill="url(#fireGrad)"/>
+    <text x="36" y="154" fill="#ffffff" font-family="system-ui, sans-serif" font-size="12" font-weight="600">Dietary Nutrition Goal • 2200 kcal</text>
+    <text x="445" y="154" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11">92% Complete</text>
+  </g>
+
+  <!-- Bottom Badges / Tech tag strip -->
+  <g transform="translate(225, 380)">
+    <rect width="545" height="90" rx="12" fill="url(#purpleCard)" stroke="#451e6b"/>
+    <text x="24" y="32" fill="#c084fc" font-family="system-ui, sans-serif" font-size="12">Frontend &amp; Responsive Engineering</text>
+    
+    <rect x="24" y="45" width="85" height="28" rx="6" fill="#3b1d54"/>
+    <text x="36" y="64" fill="#f472b6" font-family="system-ui, sans-serif" font-size="12" font-weight="500">HTML5 / CSS3</text>
+
+    <rect x="119" y="45" width="95" height="28" rx="6" fill="#3b1d54"/>
+    <text x="131" y="64" fill="#f472b6" font-family="system-ui, sans-serif" font-size="12" font-weight="500">JavaScript ES6</text>
+
+    <rect x="224" y="45" width="115" height="28" rx="6" fill="#3b1d54"/>
+    <text x="236" y="64" fill="#f472b6" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Responsive Design</text>
+
+    <rect x="349" y="45" width="95" height="28" rx="6" fill="#3b1d54"/>
+    <text x="361" y="64" fill="#f472b6" font-family="system-ui, sans-serif" font-size="12" font-weight="500">Mobile Friendly</text>
+
+    <rect x="454" y="45" width="85" height="28" rx="6" fill="#3b1d54"/>
+    <text x="466" y="64" fill="#f472b6" font-family="system-ui, sans-serif" font-size="12" font-weight="500">UX / UI Flow</text>
+  </g>
+</svg>
